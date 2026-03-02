@@ -91,11 +91,11 @@ function Login() {
           {loading ? "Authenticating..." : "Sign In"}
         </button>
 
-        <p style={styles.loginHint}>
+        {/* <p style={styles.loginHint}>
           Demo:{" "}
           <code style={styles.inlineCode}>patient@test.com</code> /{" "}
           <code style={styles.inlineCode}>123456</code>
-        </p>
+        </p> */}
       </div>
     </div>
   );
